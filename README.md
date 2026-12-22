@@ -34,13 +34,16 @@ New-Item -ItemType Directory -Force "$HOME\.claude\skills" | Out-Null
 Copy-Item -Recurse -Force i-moved\skills\i-moved "$HOME\.claude\skills\"
 ```
 
+To update later, delete the old `i-moved` folder inside `.claude/skills` first, then copy again. Otherwise recipes that were removed from the project stay on your computer.
+
 ### Connect Chrome to Claude Code
 
 You need Chrome, Edge or another Chromium-based browser and a paid Claude plan. An API key is not enough, and WSL is not supported, so on Windows run Claude Code in PowerShell.
 
 1. Install the [Claude extension](https://chromewebstore.google.com/detail/claude/fcoeoabgfenejglbffodgkkbkcdhcgfn) and sign in with the same Claude account you use in Claude Code.
-2. Restart the browser, then start Claude Code with `claude --chrome`.
-3. Type `/chrome` and check that the status is **Enabled**. If it is not, choose **Reconnect extension**.
+2. Start Claude Code with `claude --chrome`. The first time, a dialog appears: press Enter to continue.
+3. Restart the browser once so that it picks up the connection.
+4. Type `/chrome` and check that the status is **Enabled**. If it is not, choose **Reconnect extension**.
 
 If it still does not connect, see the [official guide](https://code.claude.com/docs/en/chrome).
 
