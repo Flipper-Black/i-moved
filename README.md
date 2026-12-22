@@ -1,0 +1,67 @@
+# I moved
+
+**Tell your AI agent "I moved". It updates your address at the companies you choose and asks before every change.**
+
+> Early version. One recipe has been tested on a real account, but only by saving the address that was already there. Start with a dry run.
+
+## How it works
+
+1. You say "I moved" and give your new address.
+2. You choose the companies.
+3. Your agent opens each site and you log in yourself.
+4. It fills in the new address, shows you old and new, and waits for your yes.
+5. You get a list of what changed and what is left for you to do.
+
+You need an AI agent that supports skills and can control a browser window you can see, such as Claude Code with a browser extension.
+
+## Try it
+
+```sh
+git clone https://github.com/Flipper-Black/i-moved
+mkdir -p ~/.claude/skills
+cp -R i-moved/skills/i-moved ~/.claude/skills/
+```
+
+Then tell your agent: `I moved. Do a dry run for Deutsche Bahn.`
+
+A dry run fills in the form and stops before saving.
+
+## Companies
+
+All recipes are for Germany so far.
+
+| Company | Source | Tested on a real account |
+|---|---|---|
+| [ADAC](skills/i-moved/recipes/adac.md) | summary | not yet |
+| [Amazon](skills/i-moved/recipes/amazon.md) | summary | no: Claude in Chrome blocks the site, so do it by hand |
+| [Deutsche Bahn](skills/i-moved/recipes/deutsche-bahn.md) | read | dry run and unchanged save, 2026-12-22 |
+| [DHL](skills/i-moved/recipes/dhl.md) | read | not yet |
+| [eBay](skills/i-moved/recipes/ebay.md) | read | not yet |
+| [ING](skills/i-moved/recipes/ing.md) | read | not yet |
+| [PayPal](skills/i-moved/recipes/paypal.md) | summary | not yet |
+| [Rundfunkbeitrag](skills/i-moved/recipes/rundfunkbeitrag.md) | read | not yet |
+| [Techniker Krankenkasse](skills/i-moved/recipes/tk.md) | read | not yet |
+| [Telekom mobile](skills/i-moved/recipes/telekom.md) | summary | not yet |
+
+**Read** means the steps come from the company's own help page. **Summary** means we could not open that page and used search results, so expect more mistakes.
+
+This project is not connected to any of these companies.
+
+## Your data
+
+- The skill tells the agent never to ask for or type a password or code. You log in yourself.
+- It tells the agent not to write your address to a file.
+- The project has no server and collects nothing. Your agent's provider still sees the conversation and the pages the agent opens, under its own privacy terms.
+- These are instructions to an AI, not a technical lock. Watch the window and read each change before you say yes.
+
+## Add a company
+
+1. Copy a file in [`skills/i-moved/recipes`](skills/i-moved/recipes) and change it. Take the steps from the company's own help page.
+2. Add it to the table above.
+3. Run `python3 check.py` and `python3 -m unittest`.
+
+Set `last_tested` only to a day on which you changed or dry-ran a real account with the recipe. Never include your own address, customer number or screenshots of your account.
+
+## License
+
+[MIT](LICENSE)
