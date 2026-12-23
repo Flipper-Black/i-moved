@@ -12,9 +12,13 @@
 4. It fills in the new address, shows you old and new, and waits for your yes.
 5. You get a list of what changed and what is left for you to do.
 
-You need an AI agent that supports skills and can control a browser window you can see, such as Claude Code with a browser extension.
+You need an AI agent that supports skills and can control a browser window you can see, such as Claude Code with the Claude in Chrome extension ([setup](#connect-chrome-to-claude-code)).
 
 ## Try it
+
+### Install the skill
+
+macOS or Linux:
 
 ```sh
 git clone https://github.com/Flipper-Black/i-moved
@@ -22,7 +26,30 @@ mkdir -p ~/.claude/skills
 cp -R i-moved/skills/i-moved ~/.claude/skills/
 ```
 
-Then tell your agent: `I moved. Do a dry run for Deutsche Bahn.`
+Windows (PowerShell):
+
+```powershell
+git clone https://github.com/Flipper-Black/i-moved
+New-Item -ItemType Directory -Force "$HOME\.claude\skills" | Out-Null
+Copy-Item -Recurse -Force i-moved\skills\i-moved "$HOME\.claude\skills\"
+```
+
+To update later, delete the old `i-moved` folder inside `.claude/skills` first, then copy again. Otherwise recipes that were removed from the project stay on your computer.
+
+### Connect Chrome to Claude Code
+
+You need Chrome, Edge or another Chromium-based browser and a paid Claude plan. An API key is not enough, and WSL is not supported, so on Windows run Claude Code in PowerShell.
+
+1. Install the [Claude extension](https://chromewebstore.google.com/detail/claude/fcoeoabgfenejglbffodgkkbkcdhcgfn) and sign in with the same Claude account and organization you use in Claude Code.
+2. Start Claude Code with `claude --chrome`. The first time, a dialog appears: press Enter to continue.
+3. Type `/chrome` and check that the status is **Enabled**.
+4. If the extension is not detected, restart the browser and check again. If it still is not connected, choose **Reconnect extension** in the `/chrome` menu.
+
+If it still does not connect, see the [official guide](https://code.claude.com/docs/en/chrome).
+
+### Start with a dry run
+
+Tell your agent: `I moved. Do a dry run for Deutsche Bahn.`
 
 A dry run fills in the form and stops before saving.
 
