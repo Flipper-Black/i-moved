@@ -2,7 +2,7 @@
 name: H&M
 country: DE
 domains: hm.com
-start_url: https://www2.hm.com/de_de/customer-service.html
+start_url: https://www2.hm.com/de_de/login
 source_url: https://www2.hm.com/de_at/customer-service/shippinganddelivery.modal.html
 evidence: summary
 source_checked: 2026-12-22

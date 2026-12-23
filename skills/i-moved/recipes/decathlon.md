@@ -1,7 +1,7 @@
 ---
 name: Decathlon
 country: DE
-domains: decathlon.de
+domains: decathlon.de login.decathlon.net
 start_url: https://www.decathlon.de/
 source_url: https://kundenservice.decathlon.de/app/answers/detail/a_id/281
 evidence: summary
