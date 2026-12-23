@@ -61,14 +61,21 @@ All recipes are for Germany so far.
 |---|---|---|
 | [ADAC](skills/i-moved/recipes/adac.md) | summary | not yet |
 | [Amazon](skills/i-moved/recipes/amazon.md) | summary | no: Claude in Chrome blocks the site, so do it by hand |
+| [Decathlon](skills/i-moved/recipes/decathlon.md) | summary | not yet |
 | [Deutsche Bahn](skills/i-moved/recipes/deutsche-bahn.md) | read | dry run and unchanged save, 2026-12-22 |
 | [DHL](skills/i-moved/recipes/dhl.md) | read | not yet |
 | [eBay](skills/i-moved/recipes/ebay.md) | read | not yet |
+| [H&M](skills/i-moved/recipes/hm.md) | summary | not yet |
+| [IKEA](skills/i-moved/recipes/ikea.md) | summary | not yet |
 | [ING](skills/i-moved/recipes/ing.md) | read | not yet |
+| [OTTO](skills/i-moved/recipes/otto.md) | read | not yet |
 | [PayPal](skills/i-moved/recipes/paypal.md) | summary | not yet |
 | [Rundfunkbeitrag](skills/i-moved/recipes/rundfunkbeitrag.md) | read | not yet |
 | [Techniker Krankenkasse](skills/i-moved/recipes/tk.md) | read | not yet |
 | [Telekom mobile](skills/i-moved/recipes/telekom.md) | summary | not yet |
+| [Thalia](skills/i-moved/recipes/thalia.md) | summary | not yet |
+| [Vinted](skills/i-moved/recipes/vinted.md) | read | not yet |
+| [Zalando](skills/i-moved/recipes/zalando.md) | summary | not yet |
 
 **Read** means the steps come from the company's own help page. **Summary** means we could not open that page and used search results, so expect more mistakes.
 
