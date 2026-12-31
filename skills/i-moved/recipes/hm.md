@@ -3,16 +3,15 @@ name: H&M
 country: DE
 domains: hm.com
 start_url: https://www2.hm.com/de_de/login
-source_url: https://www2.hm.com/de_at/customer-service/shippinganddelivery.modal.html
-evidence: summary
-source_checked: 2026-12-22
+source_url: https://www2.hm.com/de_de/customer-service/shippinganddelivery.html
+evidence: read
+source_checked: 2026-12-31
 last_tested: never
 ---
 
 ## Before you start
 
 - The address of an order already placed can usually not be changed.
-- The steps come from the Austrian H&M help page. The German site may look different.
 
 ## Steps
 
