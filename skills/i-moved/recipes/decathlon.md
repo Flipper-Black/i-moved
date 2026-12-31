@@ -3,14 +3,15 @@ name: Decathlon
 country: DE
 domains: decathlon.de login.decathlon.net
 start_url: https://www.decathlon.de/
-source_url: https://kundenservice.decathlon.de/app/answers/detail/a_id/281
+source_url: https://www.decathlon.de/help
 evidence: summary
-source_checked: 2026-12-22
+source_checked: 2026-12-31
 last_tested: never
 ---
 
 ## Before you start
 
+- The help page behind these steps is offline, and we found no current one about changing an address. The menus may have changed.
 - The address of an order already placed can usually not be changed, and an invoice address cannot be changed afterwards.
 
 ## Steps
